@@ -30,9 +30,9 @@ After running the container, your application will be available in your web brow
 
 # http://localhost:5000
 
-## Project Structure
-### app.py: The main Flask application file.
+# Project Structure
+# app.py: The main Flask application file.
 
-requirements.txt: Lists the Python dependencies required by the application.
+# requirements.txt: Lists the Python dependencies required by the application.
 
-Dockerfile: The instructions for building the Docker image.
+# Dockerfile: The instructions for building the Docker image.
